@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Goutham | Frontend Developer</title>
+  <meta name="description" content="Frontend Developer portfolio of Goutham — Lifelong Learner, open to opportunities." />
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Goutham<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"    class="nav-link">Home</a></li>
+        <li><a href="#about"   class="nav-link">About</a></li>
+        <li><a href="#skills"  class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-sun" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <section class="hero" id="home">
+    <!-- Floating orb decorations -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+
+      <h1 class="hero-name reveal">
+        Hi, I'm <span class="name-highlight">Goutham</span>
+      </h1>
+
+      <div class="hero-title reveal">
+        <span class="typewriter" id="typewriter"></span>
+      </div>
+
+      <p class="hero-tagline reveal">
+        Frontend Developer &nbsp;·&nbsp; Lifelong Learner &nbsp;·&nbsp; Open to Opportunities
+      </p>
+
+      <p class="hero-intro reveal">
+        Passionate about learning and building real-world projects.<br />
+        Always open to new opportunities and collaborations.
+      </p>
+
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fa-solid fa-rocket"></i> View Projects
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fa-solid fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+
+      <div class="hero-social reveal">
+        <a href="mailto:goutham@email.com" class="social-icon" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="https://github.com/goutham" target="_blank" class="social-icon" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/goutham" target="_blank" class="social-icon" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Code decoration -->
+    <div class="hero-code reveal">
+      <div class="code-window">
+        <div class="code-titlebar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="filename">goutham.js</span>
+        </div>
+        <pre class="code-body"><code><span class="c-keyword">const</span> <span class="c-var">developer</span> = {
+  <span class="c-prop">name</span>:    <span class="c-string">"Goutham"</span>,
+  <span class="c-prop">role</span>:    <span class="c-string">"Frontend Dev"</span>,
+  <span class="c-prop">skills</span>: [<span class="c-string">"HTML"</span>, <span class="c-string">"CSS"</span>, <span class="c-string">"JS"</span>],
+  <span class="c-prop">learning</span>: <span class="c-bool">true</span>,
+  <span class="c-prop">openTo</span>: [
+    <span class="c-string">"internships"</span>,
+    <span class="c-string">"freelance"</span>,
+    <span class="c-string">"collaborations"</span>
+  ],
+};
+
+<span class="c-keyword">export default</span> developer;</code></pre>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-avatar reveal">
+          <div class="avatar-wrapper">
+            <div class="avatar-ring"></div>
+            <div class="avatar-initials">G</div>
+            <div class="avatar-status">
+              <span class="status-dot"></span> Open to work
+            </div>
+          </div>
+          <!-- Stats cards -->
+          <div class="about-stats">
+            <div class="stat-card reveal">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card reveal">
+              <span class="stat-number">3</span>
+              <span class="stat-label">Core Skills</span>
+            </div>
+            <div class="stat-card reveal">
+              <span class="stat-number">∞</span>
+              <span class="stat-label">Curiosity</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <h3 class="about-heading">Frontend Developer &amp; Continuous Learner</h3>
+          <p class="about-text">
+            I'm <strong>Goutham</strong>, a frontend developer with a genuine passion for web development. I love transforming ideas into interactive, accessible, and visually engaging web experiences using HTML, CSS, and JavaScript.
+          </p>
+          <p class="about-text">
+            Every project I build is an opportunity to learn something new — whether it's a clever CSS layout trick, a JavaScript pattern, or how to integrate a third-party API. I believe in learning by doing, and I'm not afraid to break things and rebuild them better.
+          </p>
+          <p class="about-text">
+            I'm actively looking for <strong>internships</strong> and <strong>freelance opportunities</strong> where I can contribute, grow, and collaborate with experienced developers. If you're looking for a motivated learner who brings energy and curiosity to the table — let's connect!
+          </p>
+
+          <div class="about-tags">
+            <span class="tag"><i class="fa-solid fa-graduation-cap"></i> Lifelong Learner</span>
+            <span class="tag"><i class="fa-solid fa-handshake"></i> Open to Collaborate</span>
+            <span class="tag"><i class="fa-solid fa-briefcase"></i> Internship Ready</span>
+            <span class="tag"><i class="fa-solid fa-code"></i> Problem Solver</span>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">
+            <i class="fa-solid fa-comment-dots"></i> Let's Talk
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ SKILLS ═══════════════════════ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What I Know</span>
+        <h2 class="section-title">Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill Card: HTML -->
+        <div class="skill-card reveal">
+          <div class="skill-icon-wrap skill-html">
+            <i class="fa-brands fa-html5"></i>
+          </div>
+          <h3 class="skill-name">HTML5</h3>
+          <p class="skill-desc">Semantic markup, accessibility, SEO best practices, and structured page layouts.</p>
+          <div class="skill-bar-track">
+            <div class="skill-bar" data-width="85">
+              <span class="skill-percent">85%</span>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span>Semantic HTML</span><span>Forms</span><span>SEO</span><span>A11y</span>
+          </div>
+        </div>
+
+        <!-- Skill Card: CSS -->
+        <div class="skill-card reveal">
+          <div class="skill-icon-wrap skill-css">
+            <i class="fa-brands fa-css3-alt"></i>
+          </div>
+          <h3 class="skill-name">CSS3</h3>
+          <p class="skill-desc">Responsive design with Flexbox &amp; Grid, animations, transitions, and dark themes.</p>
+          <div class="skill-bar-track">
+            <div class="skill-bar" data-width="80">
+              <span class="skill-percent">80%</span>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span>Flexbox</span><span>Grid</span><span>Animations</span><span>Responsive</span>
+          </div>
+        </div>
+
+        <!-- Skill Card: JavaScript -->
+        <div class="skill-card reveal">
+          <div class="skill-icon-wrap skill-js">
+            <i class="fa-brands fa-js"></i>
+          </div>
+          <h3 class="skill-name">JavaScript</h3>
+          <p class="skill-desc">DOM manipulation, ES6+ features, async/await, Fetch API, and local storage.</p>
+          <div class="skill-bar-track">
+            <div class="skill-bar" data-width="75">
+              <span class="skill-percent">75%</span>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span>ES6+</span><span>DOM</span><span>Fetch API</span><span>Async</span>
+          </div>
+        </div>
+
+        <!-- Tools row -->
+        <div class="skill-card reveal tools-card">
+          <h3 class="skill-name"><i class="fa-solid fa-screwdriver-wrench"></i> Tools &amp; More</h3>
+          <div class="tools-grid">
+            <div class="tool-item">
+              <i class="fa-brands fa-git-alt"></i>
+              <span>Git</span>
+            </div>
+            <div class="tool-item">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </div>
+            <div class="tool-item">
+              <i class="fa-solid fa-code"></i>
+              <span>VS Code</span>
+            </div>
+            <div class="tool-item">
+              <i class="fa-brands fa-figma"></i>
+              <span>Figma</span>
+            </div>
+            <div class="tool-item">
+              <i class="fa-brands fa-node-js"></i>
+              <span>Node.js</span>
+            </div>
+            <div class="tool-item">
+              <i class="fa-solid fa-database"></i>
+              <span>MongoDB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What I've Built</span>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Fetched live from the backend API</p>
+      </div>
+
+      <!-- Filter buttons -->
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Productivity">Productivity</button>
+        <button class="filter-btn" data-filter="API Integration">API</button>
+        <button class="filter-btn" data-filter="UI Clone">UI Clone</button>
+        <button class="filter-btn" data-filter="E-Commerce">E-Commerce</button>
+      </div>
+
+      <!-- API status indicator -->
+      <div class="api-status reveal" id="apiStatus">
+        <span class="status-dot loading"></span>
+        <span id="apiStatusText">Connecting to backend API...</span>
+      </div>
+
+      <!-- Projects grid (populated by JS) -->
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Skeleton loaders -->
+        <div class="project-skeleton"></div>
+        <div class="project-skeleton"></div>
+        <div class="project-skeleton"></div>
+        <div class="project-skeleton"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-sub">
+          I am always open to learning, collaborations, and new opportunities.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info cards -->
+        <div class="contact-info reveal">
+          <a href="mailto:gouthamjena07@gmail.com" class="contact-card">
+            <div class="contact-card-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p>gouthamjena07@gmail.com</p>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+          </a>
+
+          <a href="https://github.com/goutham" target="_blank" class="contact-card">
+            <div class="contact-card-icon">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <div>
+              <h4>GitHub</h4>
+              <p>github.com/goutham</p>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+          </a>
+
+          <a href="https://linkedin.com/in/Goutham Jena" target="_blank" class="contact-card">
+            <div class="contact-card-icon">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <div>
+              <h4>LinkedIn</h4>
+              <p>linkedin.com/in/Goutham Jena</p>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+          </a>
+
+          <div class="availability-badge reveal">
+            <span class="avail-dot"></span>
+            <div>
+              <strong>Currently Available</strong>
+              <p>Internships · Freelance · Collaborations</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Hi Goutham, I'd love to collaborate..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Send Message</span>
+            </button>
+            <div class="form-feedback" id="formFeedback"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>Goutham<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-tagline">Built with purpose and JavaScript</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Goutham · Frontend Developer</p>
+        <!-- <p>Powered by Node.js + Express + MongoDB</p> -->
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
